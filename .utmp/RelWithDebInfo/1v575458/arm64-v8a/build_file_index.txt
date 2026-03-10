@@ -1,0 +1,2 @@
+C:\Game Dev\Unity Files\Brainrot Merge 3d\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Game Dev\Unity Files\Brainrot Merge 3d\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
