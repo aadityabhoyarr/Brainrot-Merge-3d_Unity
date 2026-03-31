@@ -3,11 +3,83 @@
   "WorkspaceRootPath": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|c:\\game dev\\unity files\\brainrot merge 3d\\assets\\script\\optimisation\\frameratecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|c:\\game dev\\unity files\\brainrot merge 3d\\assets\\script\\machenic\\power up\\magnetitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\power up\\magnetitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\mergeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\mergeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|c:\\game dev\\unity files\\brainrot merge 3d\\assets\\script\\machenic\\power up\\bombitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\power up\\bombitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|c:\\game dev\\unity files\\brainrot merge 3d\\assets\\script\\machenic\\aimandshoot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\aimandshoot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\juice\\rotateandpulseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\juice\\rotateandpulseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\effects\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effects\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\coinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\coinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\saveloadmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\saveloadmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\MainMenuManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\Machenic\\MainMenuManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\juice\\surprisepanelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\juice\\surprisepanelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\optimisation\\gameresetmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\optimisation\\gameresetmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\camera\\cameraorbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\camera\\cameraorbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\ui\\buttontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\buttontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\juice\\surpriseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\juice\\surpriseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\effects\\floatingtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effects\\floatingtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\gameoverzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\gameoverzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\effects\\linetargeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effects\\linetargeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\optimisation\\frameratecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\optimisation\\frameratecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|c:\\game dev\\unity files\\brainrot merge 3d\\assets\\script\\optimisation\\accuratefps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\optimisation\\accuratefps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\optimisation\\accuratefps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -15,20 +87,12 @@
       "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\juice\\spawn pop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\mergeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\mergeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\aimandshoot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\aimandshoot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\machenic\\centergravity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\machenic\\centergravity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\assets\\script\\camera\\cameraorbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC402DC8-24B2-E565-F5E4-07BEC156104F}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\camera\\cameraorbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\UI\\UniversalPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Script\\UI\\UniversalPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -43,6 +107,238 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "MagnetItem.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\Power Up\\MagnetItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\Power Up\\MagnetItem.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\Power Up\\MagnetItem.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\Power Up\\MagnetItem.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAmwJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:45:04.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BombItem.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\Power Up\\BombItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\Power Up\\BombItem.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\Power Up\\BombItem.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\Power Up\\BombItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:20:48.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RotateAndPulseUI.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Juice\\RotateAndPulseUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Juice\\RotateAndPulseUI.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Juice\\RotateAndPulseUI.cs",
+              "RelativeToolTip": "Assets\\Script\\Juice\\RotateAndPulseUI.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T13:34:18.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CameraOrbit.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Camera\\CameraOrbit.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Camera\\CameraOrbit.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Camera\\CameraOrbit.cs",
+              "RelativeToolTip": "Assets\\Script\\Camera\\CameraOrbit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:40:14.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UniversalPanel.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\UI\\UniversalPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\UI\\UniversalPanel.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\UI\\UniversalPanel.cs",
+              "RelativeToolTip": "Assets\\Script\\UI\\UniversalPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:04:34.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MergeItem.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\MergeItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\MergeItem.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\MergeItem.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\MergeItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T21:58:36.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SurprisePanelManager.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Juice\\SurprisePanelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Juice\\SurprisePanelManager.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Juice\\SurprisePanelManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Juice\\SurprisePanelManager.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAiwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:24:20.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CoinManager.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\CoinManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\CoinManager.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\CoinManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\CoinManager.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAA+wFAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T20:25:02.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Effects\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effects\\LevelManager.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Effects\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Effects\\LevelManager.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAYwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:33:50.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AimAndShoot.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\AimAndShoot.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\AimAndShoot.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\AimAndShoot.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\AimAndShoot.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAAwIoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T13:19:42.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainMenuManager.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\MainMenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\MainMenuManager.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\MainMenuManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\MainMenuManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T11:55:51.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SaveLoadManager.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\SaveLoadManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\SaveLoadManager.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\SaveLoadManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\SaveLoadManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T12:00:45.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ScoreManager.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\ScoreManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\ScoreManager.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\ScoreManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\ScoreManager.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAEwG0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T10:51:06.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameResetManager.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Optimisation\\GameResetManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Optimisation\\GameResetManager.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Optimisation\\GameResetManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Optimisation\\GameResetManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:18:25.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ButtonTest.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\UI\\ButtonTest.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\UI\\ButtonTest.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\UI\\ButtonTest.cs",
+              "RelativeToolTip": "Assets\\Script\\UI\\ButtonTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:36:58.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SurpriseItem.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Juice\\SurpriseItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Juice\\SurpriseItem.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Juice\\SurpriseItem.cs",
+              "RelativeToolTip": "Assets\\Script\\Juice\\SurpriseItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T20:31:31.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GameOverZone.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\GameOverZone.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\GameOverZone.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\GameOverZone.cs",
+              "RelativeToolTip": "Assets\\Script\\Machenic\\GameOverZone.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAwwIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:59:51.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FloatingText.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Effects\\FloatingText.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effects\\FloatingText.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Effects\\FloatingText.cs",
+              "RelativeToolTip": "Assets\\Script\\Effects\\FloatingText.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T13:57:24.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LineTargeter.cs",
+              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Effects\\LineTargeter.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effects\\LineTargeter.cs",
+              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Effects\\LineTargeter.cs",
+              "RelativeToolTip": "Assets\\Script\\Effects\\LineTargeter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:22:27.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "FrameRateController.cs",
               "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Optimisation\\FrameRateController.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Optimisation\\FrameRateController.cs",
@@ -50,12 +346,11 @@
               "RelativeToolTip": "Assets\\Script\\Optimisation\\FrameRateController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T19:34:11.391Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-04T19:34:11.391Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 19,
               "Title": "AccurateFPS.cs",
               "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Optimisation\\AccurateFPS.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Optimisation\\AccurateFPS.cs",
@@ -63,12 +358,11 @@
               "RelativeToolTip": "Assets\\Script\\Optimisation\\AccurateFPS.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T18:34:43.163Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-04T18:34:43.163Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 20,
               "Title": "Spawn Pop.cs",
               "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Juice\\Spawn Pop.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Juice\\Spawn Pop.cs",
@@ -80,31 +374,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MergeItem.cs",
-              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\MergeItem.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\MergeItem.cs",
-              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\MergeItem.cs",
-              "RelativeToolTip": "Assets\\Script\\Machenic\\MergeItem.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAkwC0AAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T21:58:36.728Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AimAndShoot.cs",
-              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\AimAndShoot.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\AimAndShoot.cs",
-              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\AimAndShoot.cs",
-              "RelativeToolTip": "Assets\\Script\\Machenic\\AimAndShoot.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAkwFwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T13:19:42.899Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 21,
               "Title": "CenterGravity.cs",
               "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Machenic\\CenterGravity.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Machenic\\CenterGravity.cs",
@@ -113,18 +383,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-03T12:56:02.706Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CameraOrbit.cs",
-              "DocumentMoniker": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Camera\\CameraOrbit.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\Camera\\CameraOrbit.cs",
-              "ToolTip": "C:\\Game Dev\\Unity Files\\Brainrot Merge 3d\\Assets\\Script\\Camera\\CameraOrbit.cs",
-              "RelativeToolTip": "Assets\\Script\\Camera\\CameraOrbit.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T07:40:14.586Z"
             }
           ]
         }

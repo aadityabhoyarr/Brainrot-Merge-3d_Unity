@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 6931587713871753982}
   - component: {fileID: -2718247762180571052}
   - component: {fileID: 1147298876293428804}
+  - component: {fileID: -2739720686219929227}
   m_Layer: 0
   m_Name: Tralalero Tralala_9
   m_TagString: MergeItem
@@ -186,7 +187,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MergeItem
   itemLevel: 9
   nextLevelPrefab: {fileID: 5362115840351607901, guid: 290daa93c7c28c54b971e03cba7cc725, type: 3}
+  coinsRewarded: 2
+  scoreRewarded: 20
   mergeEffectPrefab: {fileID: 9157105887711914197, guid: c4f829cb7dd4b864caf8832ec5b1ee55, type: 3}
+  floatingTextPrefab: {fileID: 4537742291198649515, guid: 2a18550d7eb6961469fedcb1298c1b11, type: 3}
 --- !u!114 &1147298876293428804
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -224,6 +228,18 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &-2739720686219929227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 911508926691440039}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350369080f01bef45b3fab6b144c3ae9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockUpwardMovement
 --- !u!1 &3450536735815596472
 GameObject:
   m_ObjectHideFlags: 0

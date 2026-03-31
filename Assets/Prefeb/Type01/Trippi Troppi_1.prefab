@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3731444813537547506}
   - component: {fileID: 585052074143226670}
   - component: {fileID: 9112411464926866376}
+  - component: {fileID: -1379290587403539965}
   m_Layer: 0
   m_Name: Trippi Troppi_1
   m_TagString: MergeItem
@@ -120,7 +121,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MergeItem
   itemLevel: 1
   nextLevelPrefab: {fileID: 4009235757636721538, guid: ee07ea6025a6f314cb03a60151bbbfeb, type: 3}
+  coinsRewarded: 2
+  scoreRewarded: 20
   mergeEffectPrefab: {fileID: 9157105887711914197, guid: c4f829cb7dd4b864caf8832ec5b1ee55, type: 3}
+  floatingTextPrefab: {fileID: 4537742291198649515, guid: 2a18550d7eb6961469fedcb1298c1b11, type: 3}
 --- !u!114 &9112411464926866376
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -158,6 +162,18 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &-1379290587403539965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7320324085855155345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350369080f01bef45b3fab6b144c3ae9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockUpwardMovement
 --- !u!1 &8534965212535898777
 GameObject:
   m_ObjectHideFlags: 0

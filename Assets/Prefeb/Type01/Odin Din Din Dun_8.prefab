@@ -106,6 +106,7 @@ GameObject:
   - component: {fileID: 8437351763774455243}
   - component: {fileID: -8685114132450514278}
   - component: {fileID: 3921037674115848359}
+  - component: {fileID: -8390504795978683944}
   m_Layer: 0
   m_Name: Odin Din Din Dun_8
   m_TagString: MergeItem
@@ -254,7 +255,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MergeItem
   itemLevel: 8
   nextLevelPrefab: {fileID: 911508926691440039, guid: 69888949d4f9b6e489337341665fec91, type: 3}
+  coinsRewarded: 2
+  scoreRewarded: 20
   mergeEffectPrefab: {fileID: 9157105887711914197, guid: c4f829cb7dd4b864caf8832ec5b1ee55, type: 3}
+  floatingTextPrefab: {fileID: 4537742291198649515, guid: 2a18550d7eb6961469fedcb1298c1b11, type: 3}
 --- !u!114 &3921037674115848359
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -292,3 +296,15 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &-8390504795978683944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6507211055833815693}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350369080f01bef45b3fab6b144c3ae9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockUpwardMovement

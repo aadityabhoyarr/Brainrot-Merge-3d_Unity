@@ -105,6 +105,7 @@ GameObject:
   - component: {fileID: 4430816228463203768}
   - component: {fileID: 2252324636623709422}
   - component: {fileID: 5680906191613754639}
+  - component: {fileID: -2882596150132469067}
   m_Layer: 0
   m_Name: Chimpanzini Bananini_5
   m_TagString: MergeItem
@@ -232,7 +233,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MergeItem
   itemLevel: 5
   nextLevelPrefab: {fileID: 7770367205532988253, guid: c41daff5ed8ca4f44aca91da5c1cf5ef, type: 3}
+  coinsRewarded: 2
+  scoreRewarded: 20
   mergeEffectPrefab: {fileID: 9157105887711914197, guid: c4f829cb7dd4b864caf8832ec5b1ee55, type: 3}
+  floatingTextPrefab: {fileID: 4537742291198649515, guid: 2a18550d7eb6961469fedcb1298c1b11, type: 3}
 --- !u!114 &5680906191613754639
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -270,3 +274,15 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &-2882596150132469067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3330066550891513566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350369080f01bef45b3fab6b144c3ae9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockUpwardMovement

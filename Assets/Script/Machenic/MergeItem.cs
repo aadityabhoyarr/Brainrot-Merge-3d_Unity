@@ -3,56 +3,78 @@ using UnityEngine;
 public class MergeItem : MonoBehaviour
 {
     [Header("Merge Settings")]
-    [Tooltip("The level of this item (e.g., 1 for A, 2 for B, 3 for C)")]
     public int itemLevel = 1;
-
-    [Tooltip("Drag the upgraded prefab here")]
     public GameObject nextLevelPrefab;
 
-    [Header("Visual Effects")]
-    [Tooltip("Drag your particle system prefab here")]
-    public GameObject mergeEffectPrefab; // Added this!
+    [Header("Reward Settings")]
+    [Tooltip("Coins given ONLY if this merge is part of a combo")]
+    public int coinsRewarded = 10;
 
-    // This prevents the double-spawn bug
+    [Tooltip("Score given for EVERY successful merge")]
+    public int scoreRewarded = 20; 
+
+    [Header("Visual Effects")]
+    public GameObject mergeEffectPrefab;
+
+    [Header("Visual Effects")]
+    public GameObject floatingTextPrefab; // ADD THIS LINE!
+
     private bool hasMerged = false;
 
     void OnCollisionEnter(Collision collision)
     {
-        // 1. Safety check
         if (hasMerged) return;
 
-        // 2. Did we hit another merge item?
-        MergeItem otherItem = collision.gameObject.GetComponent<MergeItem>();
-
-        if (otherItem != null)
+        if (collision.gameObject.TryGetComponent(out MergeItem otherItem))
         {
-            // 3. Are they the EXACT same level?
             if (otherItem.itemLevel == this.itemLevel && !otherItem.hasMerged)
             {
-                // 4. Lock them down
                 this.hasMerged = true;
                 otherItem.hasMerged = true;
 
-                // 5. Calculate the middle point between the two objects
                 Vector3 spawnPosition = (this.transform.position + otherItem.transform.position) / 2f;
 
-                // ---> NEW: Play the particle effect! <---
                 if (mergeEffectPrefab != null)
                 {
-                    // Spawn the particle effect
                     GameObject effect = Instantiate(mergeEffectPrefab, spawnPosition, Quaternion.identity);
-
-                    // Destroy the particle object after 2 seconds so it doesn't clutter your game and cause lag
-                    Destroy(effect, 5f);
+                    Destroy(effect, 2f);
                 }
 
-                // 6. Spawn the upgraded item
                 if (nextLevelPrefab != null)
                 {
                     Instantiate(nextLevelPrefab, spawnPosition, Quaternion.identity);
                 }
 
-                // 7. Destroy both old objects
+                // Give Combo Coins
+                if (CoinManager.Instance != null)
+                {
+                    CoinManager.Instance.RegisterMerge(coinsRewarded);
+                }
+
+                // ---------------------------------------------------------
+                // NEW: Get the Multiplied Score AND Spawn Floating Text
+                // ---------------------------------------------------------
+                int finalScoreEarned = scoreRewarded; // Default fallback
+
+                if (ScoreManager.Instance != null)
+                {
+                    // Add the score and immediately save the multiplied result!
+                    finalScoreEarned = ScoreManager.Instance.AddScore(scoreRewarded);
+                }
+
+                if (floatingTextPrefab != null)
+                {
+                    Vector3 textSpawnPos = spawnPosition + new Vector3(0, 1f, 0);
+                    GameObject floatText = Instantiate(floatingTextPrefab, textSpawnPos, Quaternion.identity);
+
+                    FloatingText textScript = floatText.GetComponent<FloatingText>();
+                    if (textScript != null)
+                    {
+                        // Pass the MULTIPLIED score to the floating text!
+                        textScript.Setup(finalScoreEarned);
+                    }
+                }
+
                 Destroy(this.gameObject);
                 Destroy(otherItem.gameObject);
             }

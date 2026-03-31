@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems; // Required for UI check
 
 public class CameraOrbit : MonoBehaviour
 {
@@ -8,6 +9,12 @@ public class CameraOrbit : MonoBehaviour
 
     void Update()
     {
+        // NEW: If the mouse is over a UI Button, stop the camera from stealing the click!
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
+        {
+            return;
+        }
+
         // Start Dragging
         if (Input.GetMouseButtonDown(0))
         {
@@ -21,14 +28,10 @@ public class CameraOrbit : MonoBehaviour
             isDragging = false;
         }
 
-        // Spin the Camera Holder like a turntable
         if (isDragging)
         {
             float deltaX = Input.mousePosition.x - previousMouseX;
-
-            // Rotate around the Y axis
             transform.Rotate(Vector3.up, deltaX * rotationSpeed * Time.deltaTime);
-
             previousMouseX = Input.mousePosition.x;
         }
     }
